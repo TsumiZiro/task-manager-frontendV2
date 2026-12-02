@@ -1,0 +1,11 @@
+##Actividad 9##
+Durante esta Actividad se desarrollo un SPA dandole funcionalidad a las rutas y 
+navegacion mientras se conservaba y sincronizaba la interfaz de REACT con la API REST.
+
+##Actividad 10##
+Se pulira las funciones dandoles funcionalidad al C.R.U.D
+con la conenexion de Mondo DB.
+
+##Actividad 11##
+Se integra con Back, Trayendo la autenticacion ahora pidiendo autenticacion.
+Tambien se integra
