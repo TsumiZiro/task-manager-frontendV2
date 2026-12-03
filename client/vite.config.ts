@@ -6,5 +6,6 @@ export default defineConfig({
   server: {
     port: 5173,
     strictPort: true,
+    allowedHosts: ["task-manager-frontendv2.onrender.com"],
   },
 });
