@@ -4,8 +4,10 @@
 - Rama: main
 - Servicio: NOMBRE
 - URL: https://FRONTEND.onrender.com
+- Tipo de servicio en Render: Static Site (no Node Web Service)
 - Build: pnpm verify
 - Publicación: dist
+- Comando de inicio: no aplica; Render sirve los archivos estáticos de dist
 - VITE_API_URL: https://BACKEND.onrender.com/api
 - Rewrite: /* hacia /index.html
 ## Backend relacionado
