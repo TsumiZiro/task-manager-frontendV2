@@ -9,7 +9,7 @@ export default defineConfig({
   server: {
     proxy: {
       "/api": {
-        target: "https://task-manager-frontendv2.onrender.com",
+        target: "https://task-manager-rrgb.onrender.com",
         changeOrigin: true,
       },
     },
